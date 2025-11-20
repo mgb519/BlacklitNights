@@ -1,0 +1,52 @@
+# Unreal Engine
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Build artifacts
+*.obj
+*.pdb
+*.idb
+*.ilk
+
+# User-specific files
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Crash dumps
+*.dmp
+
+# OS files
+.DS_Store
+Thumbs.db
